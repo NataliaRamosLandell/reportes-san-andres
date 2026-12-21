@@ -1103,7 +1103,9 @@ def main():
     output_dir = Path(__file__).parent / config.get("output_dir", "output")
     output_dir.mkdir(exist_ok=True, parents=True)
     main_filename = config.get("output_filename", "dashboard.html")
-    archive_url = config.get("archive_url")   # ej. "archivo/index.html"; vacio = sin historial
+    # Historial ENCENDIDO por defecto (aunque config.json no traiga "archive_url").
+    # Para apagarlo: "enable_history": false en config.json.
+    archive_url = (config.get("archive_url") or "archivo/index.html") if config.get("enable_history", True) else None
 
     # Ultima semana completa (lunes a domingo). Una semana pertenece al mes
     # de su DOMINGO: la del 30 de nov al 6 de dic cuenta como de diciembre.
