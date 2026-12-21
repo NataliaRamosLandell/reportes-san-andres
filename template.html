@@ -50,6 +50,9 @@
   .legend{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px;font-size:12px;color:var(--text-muted);}
   .legend span{display:inline-flex;align-items:center;gap:6px;}
   .legend i{width:10px;height:10px;border-radius:2px;display:inline-block;}
+  .top-nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;}
+  .top-nav a{color:#fff;background:var(--red);font-size:13px;font-weight:bold;text-decoration:none;padding:8px 16px;border-radius:20px;}
+  .top-nav a:hover{background:#C9402F;}
   footer{text-align:center;padding:24px;font-size:12px;color:var(--text-muted);}
   .ad-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;}
   .ad-card{background:#fff;border:0.5px solid var(--border);border-radius:10px;padding:10px 10px 12px;display:flex;flex-direction:column;max-width:180px;}
@@ -82,6 +85,12 @@
   <div class="dots"><span></span><span></span><span></span><span></span></div>
   <h1>Dashboard de resultados de marketing digital</h1>
   <p>{{ client_name }} — {{ report_kind_label }} · Resultados {{ kpi_period_label }}</p>
+  {% if archive_url %}
+  <nav class="top-nav">
+    {% if annual_url %}<a href="{{ annual_url }}">Reporte anual {{ annual_year }}</a>{% endif %}
+    <a href="{{ archive_url }}">Historial de reportes</a>
+  </nav>
+  {% endif %}
 </header>
 
 <main>
