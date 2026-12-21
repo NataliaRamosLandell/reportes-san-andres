@@ -50,6 +50,9 @@
   .legend{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:10px;font-size:12px;color:var(--text-muted);}
   .legend span{display:inline-flex;align-items:center;gap:6px;}
   .legend i{width:10px;height:10px;border-radius:2px;display:inline-block;}
+  .top-nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;}
+  .top-nav a{color:#fff;background:var(--red);font-size:13px;font-weight:bold;text-decoration:none;padding:8px 16px;border-radius:20px;}
+  .top-nav a:hover{background:#C9402F;}
   footer{text-align:center;padding:24px;font-size:12px;color:var(--text-muted);}
   .ad-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;}
   .ad-card{background:#fff;border:0.5px solid var(--border);border-radius:10px;padding:10px 10px 12px;display:flex;flex-direction:column;max-width:180px;}
@@ -82,24 +85,32 @@
   <div class="dots"><span></span><span></span><span></span><span></span></div>
   <h1>Dashboard de resultados de marketing digital</h1>
   <p>San Andres — Reporte semanal · Resultados de la semana del 30 de noviembre al 6 de diciembre 2026</p>
+  
+  <nav class="top-nav">
+    
+    <a href="index.html">Historial de reportes</a>
+  </nav>
+  
 </header>
 
 <main>
 
   <section>
     <h2>Resumen ejecutivo de la semana</h2>
-    <p class="caption" style="margin-top:-10px;">Resultados de la semana del 30 de noviembre al 6 de diciembre 2026 (lunes a domingo). El reporte se actualiza cada lunes con la semana que acaba de terminar.</p>
+    <p class="caption" style="margin-top:-10px;">Datos de la semana del 30 de noviembre al 6 de diciembre 2026. De lunes a domingo; se actualiza cada lunes con la semana que acaba de terminar.</p>
     <div class="kpi-grid">
       <div class="kpi-card"><div class="label">Alcance semanal</div><div class="value">505,526</div></div>
-      <div class="kpi-card"><div class="label">Inversión de la semana</div><div class="value">$16,233.83 MXN</div></div>
+      <div class="kpi-card"><div class="label">Inversión de la semana</div><div class="value">$16,234.23 MXN</div></div>
       <div class="kpi-card"><div class="label">Whatsapps de la semana</div><div class="value">50</div></div>
       <div class="kpi-card"><div class="label">Formularios de la semana</div><div class="value">4</div></div>
-      <div class="kpi-card"><div class="label">Costo x Whatsapp</div><div class="value">$294.04</div></div>
-      <div class="kpi-card"><div class="label">Costo x Formulario</div><div class="value">$382.93</div></div>
+      <div class="kpi-card"><div class="label">Costo x Whatsapp</div><div class="value">$294.05</div></div>
+      <div class="kpi-card"><div class="label">Costo x Formulario</div><div class="value">$382.96</div></div>
       <div class="kpi-card"><div class="label">Frecuencia semanal</div><div class="value">1.7</div></div>
     </div>
     <p class="caption">Costo x Whatsapp y x Formulario calculados con el gasto de las campañas de cada objetivo, no con el gasto total de la cuenta.</p>
   </section>
+
+  
 
   
 
@@ -132,7 +143,7 @@
   
   <section>
     <h2>Top anuncios de la semana por Whatsapps generados</h2>
-    <p class="caption" style="margin-top:-8px;margin-bottom:16px;">Anuncios que mas conversaciones de Whatsapp generaron en la semana del 30 de noviembre al 6 de diciembre 2026 (se suman todas las copias del mismo anuncio en distintas campañas).</p>
+    <p class="caption" style="margin-top:-8px;margin-bottom:16px;">Anuncios que mas conversaciones de Whatsapp generaron (datos de la semana del 30 de noviembre al 6 de diciembre 2026; se suman todas las copias del mismo anuncio en distintas campañas).</p>
     <div class="ad-grid">
       
       <div class="ad-card">
@@ -182,7 +193,7 @@ Un hogar pensado pa</div>
 
   <section>
     <h2>Top anuncios de la semana por Formularios generados</h2>
-    <p class="caption" style="margin-top:-8px;margin-bottom:16px;">Anuncios que mas formularios/leads generaron en la semana del 30 de noviembre al 6 de diciembre 2026 (se suman todas las copias del mismo anuncio en distintas campañas).</p>
+    <p class="caption" style="margin-top:-8px;margin-bottom:16px;">Anuncios que mas formularios/leads generaron (datos de la semana del 30 de noviembre al 6 de diciembre 2026; se suman todas las copias del mismo anuncio en distintas campañas).</p>
     <div class="ad-grid">
       
       <div class="ad-card">
@@ -260,10 +271,11 @@ En Privada San Andrés no prometemos más… en" (11 conversaciones).</li>
 
 
 <div style="text-align:center;margin-bottom:20px;">
+  
   <a href="index.html" style="color:var(--red);font-size:13px;text-decoration:none;">Ver reportes anteriores →</a>
 </div>
 
-<footer>Quattro Marketing — generado automaticamente el 08/12/2026</footer>
+<footer>Quattro Marketing — generado automaticamente el 21/12/2026</footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
 <script>
@@ -273,9 +285,9 @@ const grid = '#E2E8F0';
 const NAVY = '#132A3E';
 const RED = '#E15241';
 
-const reach = [156053, 138147, 134691, 113510, 90881, 130756, 126718, 173962, 74096, 127587, 120176, 509679];
-const wa = [388, 338, 372, 370, 457, 260, 211, 292, 188, 327, 218, 45];
-const form = [189, 225, 219, 215, 194, 105, 98, 58, 18, 21, 21, 5];
+const reach = [156053, 138147, 134691, 113510, 90881, 130756, 126718, 173962, 74096, 127587, 120176, 540164];
+const wa = [388, 338, 372, 370, 457, 260, 211, 292, 188, 327, 218, 132];
+const form = [189, 225, 219, 215, 194, 105, 98, 58, 18, 21, 21, 18];
 
 Chart.defaults.font.family = "Calibri, 'Segoe UI', Arial, sans-serif";
 
