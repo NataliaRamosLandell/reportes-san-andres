@@ -7,7 +7,6 @@
   "period_label": "2026",
   "output_dir": "docs",
   "output_filename": "san_andres.html",
-  "report_period": "weekly",
-  "weekly_from": "2026-11-01",
-  "backfill_from": "2026-01-01"
+  "backfill_from": "2026-01",
+  "archive_url": "archivo/index.html"
 }
